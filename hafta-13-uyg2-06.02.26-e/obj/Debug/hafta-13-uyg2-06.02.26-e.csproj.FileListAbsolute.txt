@@ -1,0 +1,10 @@
+C:\Users\x\Desktop\nesne\hafta-13-uyg2-06.02.26-e\hafta-13-uyg2-06.02.26-e\bin\Debug\hafta-13-uyg2-06.02.26-e.exe.config
+C:\Users\x\Desktop\nesne\hafta-13-uyg2-06.02.26-e\hafta-13-uyg2-06.02.26-e\bin\Debug\hafta-13-uyg2-06.02.26-e.exe
+C:\Users\x\Desktop\nesne\hafta-13-uyg2-06.02.26-e\hafta-13-uyg2-06.02.26-e\bin\Debug\hafta-13-uyg2-06.02.26-e.pdb
+C:\Users\x\Desktop\nesne\hafta-13-uyg2-06.02.26-e\hafta-13-uyg2-06.02.26-e\obj\Debug\hafta-13-uyg2-06.02.26-e.csproj.AssemblyReference.cache
+C:\Users\x\Desktop\nesne\hafta-13-uyg2-06.02.26-e\hafta-13-uyg2-06.02.26-e\obj\Debug\hafta_13_uyg2_06._02._26_e.Form1.resources
+C:\Users\x\Desktop\nesne\hafta-13-uyg2-06.02.26-e\hafta-13-uyg2-06.02.26-e\obj\Debug\hafta_13_uyg2_06._02._26_e.Properties.Resources.resources
+C:\Users\x\Desktop\nesne\hafta-13-uyg2-06.02.26-e\hafta-13-uyg2-06.02.26-e\obj\Debug\hafta-13-uyg2-06.02.26-e.csproj.GenerateResource.cache
+C:\Users\x\Desktop\nesne\hafta-13-uyg2-06.02.26-e\hafta-13-uyg2-06.02.26-e\obj\Debug\hafta-13-uyg2-06.02.26-e.csproj.CoreCompileInputs.cache
+C:\Users\x\Desktop\nesne\hafta-13-uyg2-06.02.26-e\hafta-13-uyg2-06.02.26-e\obj\Debug\hafta-13-uyg2-06.02.26-e.exe
+C:\Users\x\Desktop\nesne\hafta-13-uyg2-06.02.26-e\hafta-13-uyg2-06.02.26-e\obj\Debug\hafta-13-uyg2-06.02.26-e.pdb
